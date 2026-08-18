@@ -10,7 +10,7 @@ The project includes data preprocessing, exploratory data analysis, NLP text pro
 https://email-spam-shield-by-dhanansai.streamlit.app
 
 🔗 **GitHub Repository:**  
-PASTE_YOUR_GITHUB_LINK_HERE
+https://github.com/dhanansai/Email-spam-Shield.git
 
 ---
 
