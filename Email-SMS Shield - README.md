@@ -1,4 +1,4 @@
-# 🛡️ SMS Shield — SMS Spam Detection
+# 🛡️ EMAIL/SMS Shield — SMS Spam Detection
 
 An end-to-end Machine Learning project that classifies SMS messages as **Spam** or **Ham (Normal)** using Natural Language Processing and Machine Learning.
 
@@ -7,7 +7,7 @@ The project includes data preprocessing, exploratory data analysis, NLP text pro
 ## 🚀 Live Demo
 
 🔗 **Live Application:**  
-PASTE_YOUR_STREAMLIT_LINK_HERE
+https://email-spam-shield-by-dhanansai.streamlit.app
 
 🔗 **GitHub Repository:**  
 PASTE_YOUR_GITHUB_LINK_HERE
@@ -16,7 +16,7 @@ PASTE_YOUR_GITHUB_LINK_HERE
 
 ## 📌 Project Overview
 
-Spam and fraudulent SMS messages are common and can contain unwanted advertisements, scams, or suspicious links.
+Spam and fraudulent EMAIL/SMS messages are common and can contain unwanted advertisements, scams, or suspicious links.
 
 The goal of this project is to build a machine learning model that can automatically classify an SMS message as:
 
